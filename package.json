@@ -1,0 +1,29 @@
+{
+  "name": "reeldrop",
+  "version": "1.0.0",
+  "description": "Drop any social video into Slack - Auto-embed Facebook Reels, Instagram Reels, and TikToks",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "slack",
+    "bot",
+    "facebook",
+    "instagram",
+    "tiktok",
+    "reels",
+    "video",
+    "embed"
+  ],
+  "author": "Team Hooks <hello@teamhooks.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@slack/bolt": "^4.1.0",
+    "dotenv": "^16.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
